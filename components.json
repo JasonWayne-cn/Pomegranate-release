@@ -1,0 +1,70 @@
+{
+    "components":  {
+                       "ocr":  {
+                                   "platforms":  {
+                                                     "windows-x86_64":  {
+                                                                            "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/ocr/windows-x64/1.0.0/ocr-1.0.0.zip",
+                                                                            "version":  "1.0.0",
+                                                                            "size":  21179676,
+                                                                            "sha256":  "e84666832ee20f19b55ae06d452bed0951b71ff0bca1ce1871aa713326446195"
+                                                                        }
+                                                 }
+                               },
+                       "ppt-master":  {
+                                          "platforms":  {
+                                                            "darwin-aarch64":  {
+                                                                                   "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/ppt-extension/1.3.0/ppt-extension-1.3.0.zip",
+                                                                                   "version":  "1.3.0",
+                                                                                   "size":  34505784,
+                                                                                   "sha256":  "8eaad89d23a61dbf968fb8a4559e4c2aab07c9fbae406c65c39da7f082d35cce"
+                                                                               },
+                                                            "linux-x86_64":  {
+                                                                                 "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/ppt-extension/1.3.0/ppt-extension-1.3.0.zip",
+                                                                                 "version":  "1.3.0",
+                                                                                 "size":  34505784,
+                                                                                 "sha256":  "8eaad89d23a61dbf968fb8a4559e4c2aab07c9fbae406c65c39da7f082d35cce"
+                                                                             },
+                                                            "windows-x86_64":  {
+                                                                                   "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/ppt-extension/1.3.0/ppt-extension-1.3.0.zip",
+                                                                                   "version":  "1.3.0",
+                                                                                   "size":  34505784,
+                                                                                   "sha256":  "8eaad89d23a61dbf968fb8a4559e4c2aab07c9fbae406c65c39da7f082d35cce"
+                                                                               },
+                                                            "darwin-x86_64":  {
+                                                                                  "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/ppt-extension/1.3.0/ppt-extension-1.3.0.zip",
+                                                                                  "version":  "1.3.0",
+                                                                                  "size":  34505784,
+                                                                                  "sha256":  "8eaad89d23a61dbf968fb8a4559e4c2aab07c9fbae406c65c39da7f082d35cce"
+                                                                              }
+                                                        }
+                                      },
+                       "research-assistant":  {
+                                                  "platforms":  {
+                                                                    "darwin-aarch64":  {
+                                                                                           "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/research-assistant/1.0.0/research-assistant-1.0.0.zip",
+                                                                                           "version":  "1.0.0",
+                                                                                           "size":  47796,
+                                                                                           "sha256":  "a303c72eb4a2d6794d75d0b9e4e55a68398937d0513a1476e168295635bd7111"
+                                                                                       },
+                                                                    "linux-x86_64":  {
+                                                                                         "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/research-assistant/1.0.0/research-assistant-1.0.0.zip",
+                                                                                         "version":  "1.0.0",
+                                                                                         "size":  47796,
+                                                                                         "sha256":  "a303c72eb4a2d6794d75d0b9e4e55a68398937d0513a1476e168295635bd7111"
+                                                                                     },
+                                                                    "windows-x86_64":  {
+                                                                                           "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/research-assistant/1.0.0/research-assistant-1.0.0.zip",
+                                                                                           "version":  "1.0.0",
+                                                                                           "size":  47796,
+                                                                                           "sha256":  "a303c72eb4a2d6794d75d0b9e4e55a68398937d0513a1476e168295635bd7111"
+                                                                                       },
+                                                                    "darwin-x86_64":  {
+                                                                                          "url":  "https://gitee.com/kadywen/Pomegranate-release/raw/master/components/research-assistant/1.0.0/research-assistant-1.0.0.zip",
+                                                                                          "version":  "1.0.0",
+                                                                                          "size":  47796,
+                                                                                          "sha256":  "a303c72eb4a2d6794d75d0b9e4e55a68398937d0513a1476e168295635bd7111"
+                                                                                      }
+                                                                }
+                                              }
+                   }
+}
